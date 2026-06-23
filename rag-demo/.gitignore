@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+rag_demo.egg-info/
+data/vector_store.json
+*.pyc
+private/
+career/
+*.pdf
+*.docx
+*.pptx

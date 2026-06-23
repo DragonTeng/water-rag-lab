@@ -1,0 +1,33 @@
+# Personal and private career materials
+career/
+private/
+
+# Python environments and caches
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+*.pyc
+
+# Generated demo artifacts
+rag-demo/data/vector_store.json
+rag-demo/rag_demo.egg-info/
+
+# Sensitive or source documents that should not be published accidentally
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# Local secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Logs
+*.log
